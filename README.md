@@ -1,18 +1,18 @@
 # F1-History-Simulator
-Simulatore delle stagioni di Formula 1 realizzato in Excel.
+Formula 1 season simulator created in Excel.
 # Formula 1 History Simulator
 
-Simulatore delle stagioni di Formula 1 realizzato in Excel.
+Formula 1 season simulator created in Excel.
 
-## Stato del progetto
+## Project status
 
 ⚠️ Work in Progress
 
-## Obiettivi
+## Objectives
 
-- Simulare ogni stagione di Formula 1
-- Aggiungere tutti i piloti e i team
-- Migliorare le formule
-- Rendere il file più semplice da usare
+- Simulate every Formula 1 season
+- Add all drivers and teams
+- Improve the formulas
+- Make the file easier to use
 
-Ogni consiglio è ben accetto!
+Any suggestions are welcome!
